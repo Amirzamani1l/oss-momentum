@@ -138,7 +138,7 @@ not fail a run whose data has already merged.
 
 ## Ecosystem Radar
 
-_Last run: **2026-11-29 18:17 UTC** · 42 projects · 3,948 observations · 94 days of history (2026-08-23 → 2026-11-29)_
+_Last run: **2026-11-29 23:16 UTC** · 42 projects · 3,948 observations · 94 days of history (2026-08-23 → 2026-11-29)_
 
 ![Category momentum](charts/categories.svg)
 
@@ -146,14 +146,14 @@ _Last run: **2026-11-29 18:17 UTC** · 42 projects · 3,948 observations · 94 d
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 43,491 | +795 | 1.86% | 2.63 |
-| [prometheus/prometheus](https://github.com/prometheus/prometheus) | Platform & DevOps | 68,033 | +1,172 | 1.75% | 2.36 |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 29,735 | +489 | 1.67% | 2.16 |
-| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 22,997 | +351 | 1.55% | 1.86 |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 29,020 | +418 | 1.46% | 1.64 |
-| [valkey-io/valkey](https://github.com/valkey-io/valkey) | Databases | 27,925 | +356 | 1.29% | 1.22 |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,819 | +98 | 1.27% | 1.17 |
-| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 15,889 | +178 | 1.13% | 0.82 |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 43,497 | +801 | 1.88% | 2.63 |
+| [prometheus/prometheus](https://github.com/prometheus/prometheus) | Platform & DevOps | 68,034 | +1,173 | 1.75% | 2.31 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 29,740 | +494 | 1.69% | 2.17 |
+| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,002 | +356 | 1.57% | 1.87 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 29,020 | +418 | 1.46% | 1.60 |
+| [valkey-io/valkey](https://github.com/valkey-io/valkey) | Databases | 27,929 | +360 | 1.31% | 1.23 |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,821 | +100 | 1.30% | 1.21 |
+| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 15,894 | +183 | 1.16% | 0.86 |
 
 
 ### Losing momentum (30d)
@@ -161,36 +161,36 @@ _Last run: **2026-11-29 18:17 UTC** · 42 projects · 3,948 observations · 94 d
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,524 | +14 | 0.13% | -1.67 |
-| [delta-io/delta](https://github.com/delta-io/delta) | Data engineering | 9,086 | +22 | 0.24% | -1.39 |
-| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,711 | +24 | 0.36% | -1.09 |
-| [dmlc/xgboost](https://github.com/dmlc/xgboost) | Machine learning | 29,033 | +106 | 0.37% | -1.07 |
-| [django/django](https://github.com/django/django) | Web & backend | 91,812 | +349 | 0.38% | -1.04 |
+| [delta-io/delta](https://github.com/delta-io/delta) | Data engineering | 9,086 | +22 | 0.24% | -1.40 |
+| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,711 | +24 | 0.36% | -1.10 |
+| [dmlc/xgboost](https://github.com/dmlc/xgboost) | Machine learning | 29,033 | +106 | 0.37% | -1.08 |
+| [django/django](https://github.com/django/django) | Web & backend | 91,820 | +357 | 0.39% | -1.03 |
 
 
 ### Categories
 
 | Category | Projects | Stars | 30d | Median growth | Stale |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Platform & DevOps | 5 | 333,940 | +3,143 | 0.96% | 0 |
-| Machine learning | 8 | 480,085 | +3,123 | 0.62% | 0 |
-| Data engineering | 12 | 284,641 | +2,647 | 0.81% | 0 |
-| Web & backend | 5 | 317,797 | +2,160 | 0.75% | 0 |
-| Databases | 6 | 221,402 | +2,141 | 0.99% | 0 |
-| Visualisation & apps | 6 | 219,516 | +1,256 | 0.53% | 0 |
+| Platform & DevOps | 5 | 333,961 | +3,164 | 0.96% | 0 |
+| Machine learning | 8 | 480,109 | +3,147 | 0.63% | 0 |
+| Data engineering | 12 | 284,660 | +2,666 | 0.82% | 0 |
+| Web & backend | 5 | 317,832 | +2,195 | 0.77% | 0 |
+| Databases | 6 | 221,424 | +2,163 | 1.00% | 0 |
+| Visualisation & apps | 6 | 219,521 | +1,261 | 0.53% | 0 |
 
 
 ### Watchlist
 
 | Project | Days since push | Open issues / 1k stars | Flag |
 | --- | ---: | ---: | --- |
-| [unionai-oss/pandera](https://github.com/unionai-oss/pandera) | 5 | 112.09 | issue load |
-| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 4 | 159.72 | issue load |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 3 | 91.57 | issue load |
-| [microsoft/LightGBM](https://github.com/microsoft/LightGBM) | 3 | 29.12 | issue load |
+| [unionai-oss/pandera](https://github.com/unionai-oss/pandera) | 5 | 112.07 | issue load |
+| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 4 | 159.84 | issue load |
+| [microsoft/LightGBM](https://github.com/microsoft/LightGBM) | 4 | 29.17 | issue load |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 3 | 91.55 | issue load |
 | [plotly/plotly.py](https://github.com/plotly/plotly.py) | 2 | 39.00 | issue load |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 2 | 25.17 | issue load |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 2 | 38.63 | issue load |
-| [ibis-project/ibis](https://github.com/ibis-project/ibis) | 1 | 86.43 | issue load |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 2 | 25.19 | issue load |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 2 | 38.69 | issue load |
+| [ibis-project/ibis](https://github.com/ibis-project/ibis) | 1 | 86.72 | issue load |
 
 
 _Generated automatically. Methodology in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)._
