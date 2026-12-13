@@ -138,7 +138,7 @@ not fail a run whose data has already merged.
 
 ## Ecosystem Radar
 
-_Last run: **2026-12-13 01:34 UTC** · 42 projects · 4,452 observations · 106 days of history (2026-08-23 → 2026-12-13)_
+_Last run: **2026-12-13 06:59 UTC** · 42 projects · 4,452 observations · 106 days of history (2026-08-23 → 2026-12-13)_
 
 ![Category momentum](charts/categories.svg)
 
@@ -146,14 +146,14 @@ _Last run: **2026-12-13 01:34 UTC** · 42 projects · 4,452 observations · 106 
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 43,953 | +905 | 2.10% | 2.47 |
-| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,081 | +295 | 1.87% | 2.06 |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 29,971 | +481 | 1.63% | 1.62 |
-| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,183 | +367 | 1.61% | 1.59 |
-| [valkey-io/valkey](https://github.com/valkey-io/valkey) | Databases | 28,108 | +402 | 1.45% | 1.30 |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 29,205 | +413 | 1.43% | 1.26 |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,864 | +99 | 1.27% | 0.97 |
-| [pola-rs/polars](https://github.com/pola-rs/polars) | Data engineering | 40,830 | +495 | 1.23% | 0.90 |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 43,957 | +909 | 2.11% | 2.48 |
+| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,081 | +295 | 1.87% | 2.04 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 29,973 | +483 | 1.64% | 1.63 |
+| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,185 | +369 | 1.62% | 1.59 |
+| [valkey-io/valkey](https://github.com/valkey-io/valkey) | Databases | 28,107 | +401 | 1.45% | 1.29 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 29,208 | +416 | 1.44% | 1.27 |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,865 | +100 | 1.29% | 1.00 |
+| [pola-rs/polars](https://github.com/pola-rs/polars) | Data engineering | 40,831 | +496 | 1.23% | 0.89 |
 
 
 ### Losing momentum (30d)
@@ -161,36 +161,36 @@ _Last run: **2026-12-13 01:34 UTC** · 42 projects · 4,452 observations · 106 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
 | [pallets/flask](https://github.com/pallets/flask) | Web & backend | 74,615 | -498 | -0.66% | -2.51 |
-| [django/django](https://github.com/django/django) | Web & backend | 91,308 | -421 | -0.46% | -2.15 |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 128,884 | -163 | -0.13% | -1.55 |
-| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,534 | +19 | 0.18% | -0.99 |
-| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,716 | +15 | 0.22% | -0.92 |
+| [django/django](https://github.com/django/django) | Web & backend | 91,309 | -420 | -0.46% | -2.15 |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 128,888 | -159 | -0.12% | -1.54 |
+| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,534 | +19 | 0.18% | -1.00 |
+| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,717 | +16 | 0.24% | -0.89 |
 
 
 ### Categories
 
 | Category | Projects | Stars | 30d | Median growth | Stale |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Data engineering | 12 | 285,974 | +2,838 | 0.76% | 0 |
-| Machine learning | 8 | 481,239 | +2,588 | 0.50% | 0 |
-| Databases | 6 | 222,321 | +2,007 | 0.88% | 0 |
-| Platform & DevOps | 5 | 334,159 | +1,637 | 0.80% | 0 |
-| Visualisation & apps | 6 | 220,024 | +1,239 | 0.49% | 0 |
-| Web & backend | 5 | 317,326 | +520 | 0.63% | 0 |
+| Data engineering | 12 | 285,988 | +2,852 | 0.76% | 0 |
+| Machine learning | 8 | 481,253 | +2,602 | 0.50% | 0 |
+| Databases | 6 | 222,335 | +2,021 | 0.90% | 0 |
+| Platform & DevOps | 5 | 334,169 | +1,647 | 0.80% | 0 |
+| Visualisation & apps | 6 | 220,026 | +1,241 | 0.49% | 0 |
+| Web & backend | 5 | 317,335 | +529 | 0.64% | 0 |
 
 
 ### Watchlist
 
 | Project | Days since push | Open issues / 1k stars | Flag |
 | --- | ---: | ---: | --- |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 2 | 27.12 | issue load |
-| [apache/iceberg](https://github.com/apache/iceberg) | 1 | 112.04 | issue load |
-| [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 1 | 146.46 | issue load |
-| [apache/arrow](https://github.com/apache/arrow) | 1 | 124.64 | issue load |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 3 | 27.14 | issue load |
+| [delta-io/delta](https://github.com/delta-io/delta) | 1 | 120.28 | issue load |
+| [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 1 | 146.53 | issue load |
 | [hashicorp/terraform](https://github.com/hashicorp/terraform) | 1 | 38.57 | issue load |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 1 | 92.19 | issue load |
-| [ibis-project/ibis](https://github.com/ibis-project/ibis) | 1 | 88.89 | issue load |
-| [pola-rs/polars](https://github.com/pola-rs/polars) | 1 | 73.52 | issue load |
+| [apache/arrow](https://github.com/apache/arrow) | 1 | 124.69 | issue load |
+| [redis/redis](https://github.com/redis/redis) | 1 | 41.02 | issue load |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 1 | 92.18 | issue load |
+| [pola-rs/polars](https://github.com/pola-rs/polars) | 1 | 73.60 | issue load |
 
 
 _Generated automatically. Methodology in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)._
