@@ -115,7 +115,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,ClickHouse/ClickHouse,database,51653,9500,691,12042,22352418,0,C++,Apache-2.0,v26.8.72.6-lts,0,,,,
 2026-12-22,ClickHouse/ClickHouse,database,51705,9518,723,12107,22671611,0,C++,Apache-2.0,v26.8.73.10-lts,0,,,,
 2026-12-23,ClickHouse/ClickHouse,database,51733,9528,723,12198,22861844,0,C++,Apache-2.0,v26.8.74.6-lts,0,,,,
-2026-12-24,ClickHouse/ClickHouse,database,51745,9529,722,12252,22999368,0,C++,Apache-2.0,v26.8.74.6-lts,0,,,,
+2026-12-24,ClickHouse/ClickHouse,database,51763,9534,722,12296,23111272,0,C++,Apache-2.0,v26.3.85.2-lts,0,,,,
 2026-08-23,PrefectHQ/prefect,data-engineering,23659,2475,196,854,235728,0,Python,Apache-2.0,3.8.3,9,3.8.3,868,1.0,"<3.15,>=3.10"
 2026-08-24,PrefectHQ/prefect,data-engineering,23668,2481,196,864,236447,0,Python,Apache-2.0,3.8.3,10,3.8.3,868,1.0,"<3.15,>=3.10"
 2026-08-25,PrefectHQ/prefect,data-engineering,23681,2481,196,864,236124,0,Python,Apache-2.0,3.8.4,0,3.8.4,870,1.0,"<3.15,>=3.10"
@@ -232,7 +232,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,PrefectHQ/prefect,data-engineering,24366,2768,198,845,261931,0,Python,Apache-2.0,3.9.8,11,3.9.8,956,1.0,"<3.16,>=3.11"
 2026-12-22,PrefectHQ/prefect,data-engineering,24370,2773,198,843,260576,0,Python,Apache-2.0,3.9.9,0,3.9.9,958,1.0,"<3.16,>=3.11"
 2026-12-23,PrefectHQ/prefect,data-engineering,24375,2776,198,851,260730,0,Python,Apache-2.0,3.9.9,1,3.9.9,959,1.0,"<3.16,>=3.11"
-2026-12-24,PrefectHQ/prefect,data-engineering,24376,2778,198,865,260834,0,Python,Apache-2.0,3.9.9,1,3.9.9,959,1.0,"<3.16,>=3.11"
+2026-12-24,PrefectHQ/prefect,data-engineering,24376,2782,198,871,261259,0,Python,Apache-2.0,3.9.9,1,3.9.9,960,1.0,"<3.16,>=3.11"
 2026-08-23,altair-viz/altair,visualisation,10458,866,136,145,121418,7,Python,BSD-3-Clause,v6.2.2,61,6.2.2,67,7.0,>=3.10
 2026-08-24,altair-viz/altair,visualisation,10458,866,136,145,121418,8,Python,BSD-3-Clause,v6.2.2,62,6.2.2,67,7.0,>=3.10
 2026-08-25,altair-viz/altair,visualisation,10458,867,136,146,121418,9,Python,BSD-3-Clause,v6.2.2,63,6.2.2,67,7.0,>=3.10
@@ -349,7 +349,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,altair-viz/altair,visualisation,10542,937,137,217,124861,6,Python,BSD-3-Clause,v6.4.0,14,6.4.0,69,14.0,>=3.11
 2026-12-22,altair-viz/altair,visualisation,10542,940,137,206,125030,0,Python,BSD-3-Clause,v6.4.0,15,6.4.0,69,14.0,>=3.11
 2026-12-23,altair-viz/altair,visualisation,10542,944,137,219,125030,1,Python,BSD-3-Clause,v6.4.0,16,6.4.0,69,14.0,>=3.11
-2026-12-24,altair-viz/altair,visualisation,10543,946,137,220,125030,1,Python,BSD-3-Clause,v6.4.0,16,6.4.0,69,14.0,>=3.11
+2026-12-24,altair-viz/altair,visualisation,10543,948,137,223,125030,2,Python,BSD-3-Clause,v6.4.0,17,6.4.0,69,14.0,>=3.11
 2026-08-23,apache/airflow,data-engineering,46587,17657,780,1919,697944,0,Python,Apache-2.0,3.3.1,11,3.3.1,298,4.03,"!=3.15,>=3.10"
 2026-08-24,apache/airflow,data-engineering,46598,17667,779,1926,698210,0,Python,Apache-2.0,3.3.1,12,3.3.1,298,4.03,"!=3.15,>=3.10"
 2026-08-25,apache/airflow,data-engineering,46607,17676,779,1933,697888,0,Python,Apache-2.0,3.3.1,13,3.3.1,298,4.03,"!=3.15,>=3.10"
@@ -466,7 +466,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,apache/airflow,data-engineering,48011,18665,804,2342,876826,0,Python,Apache-2.0,3.4.1,7,3.4.1,309,4.64,"!=3.15.*,>=3.11"
 2026-12-22,apache/airflow,data-engineering,48043,18699,828,2376,877806,0,Python,Apache-2.0,3.4.1,8,3.4.1,309,4.64,"!=3.15.*,>=3.11"
 2026-12-23,apache/airflow,data-engineering,48057,18732,828,2399,878067,0,Python,Apache-2.0,3.4.1,9,3.4.1,309,4.64,"!=3.15.*,>=3.11"
-2026-12-24,apache/airflow,data-engineering,48060,18727,828,2400,880693,0,Python,Apache-2.0,3.4.1,9,3.4.1,309,4.64,"!=3.15.*,>=3.11"
+2026-12-24,apache/airflow,data-engineering,48064,18731,828,2425,881464,0,Python,Apache-2.0,3.4.1,10,3.4.1,309,4.64,"!=3.15.*,>=3.11"
 2026-08-23,apache/arrow,data-engineering,17043,4252,341,2585,233087,1,C++,Apache-2.0,apache-arrow-25.0.1,13,25.0.1,65,67.73,>=3.10
 2026-08-24,apache/arrow,data-engineering,17046,4257,341,2592,233167,0,C++,Apache-2.0,apache-arrow-25.0.1,14,25.0.1,65,67.73,>=3.10
 2026-08-25,apache/arrow,data-engineering,17048,4258,341,2588,233143,0,C++,Apache-2.0,apache-arrow-25.0.1,15,25.0.1,65,67.73,>=3.10
@@ -583,7 +583,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,apache/arrow,data-engineering,17465,4574,345,2215,240561,0,C++,Apache-2.0,apache-arrow-27.0.0,0,27.0.0,68,59.82,>=3.11
 2026-12-22,apache/arrow,data-engineering,17469,4577,345,2212,240570,0,C++,Apache-2.0,apache-arrow-27.0.0,1,27.0.0,68,59.82,>=3.11
 2026-12-23,apache/arrow,data-engineering,17472,4581,345,2220,240548,0,C++,Apache-2.0,apache-arrow-27.0.0,2,27.0.0,68,59.82,>=3.11
-2026-12-24,apache/arrow,data-engineering,17472,4584,345,2220,240555,0,C++,Apache-2.0,apache-arrow-27.0.0,2,27.0.0,68,59.82,>=3.11
+2026-12-24,apache/arrow,data-engineering,17473,4590,345,2212,240555,0,C++,Apache-2.0,apache-arrow-27.0.0,3,27.0.0,68,59.82,>=3.11
 2026-08-23,apache/iceberg,data-engineering,9165,3469,182,925,112136,0,Java,Apache-2.0,apache-iceberg-1.11.0,95,,,,
 2026-08-24,apache/iceberg,data-engineering,9166,3473,181,920,112148,0,Java,Apache-2.0,apache-iceberg-1.11.0,96,,,,
 2026-08-25,apache/iceberg,data-engineering,9172,3473,181,922,112152,0,Java,Apache-2.0,apache-iceberg-1.11.0,97,,,,
@@ -700,7 +700,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,apache/iceberg,data-engineering,9517,3784,183,1052,121329,0,Java,Apache-2.0,apache-iceberg-1.12.0,82,,,,
 2026-12-22,apache/iceberg,data-engineering,9519,3786,182,1061,121335,0,Java,Apache-2.0,apache-iceberg-1.12.0,83,,,,
 2026-12-23,apache/iceberg,data-engineering,9521,3791,182,1068,121357,0,Java,Apache-2.0,apache-iceberg-1.12.0,84,,,,
-2026-12-24,apache/iceberg,data-engineering,9522,3793,182,1070,121371,0,Java,Apache-2.0,apache-iceberg-1.12.0,85,,,,
+2026-12-24,apache/iceberg,data-engineering,9522,3794,182,1075,121416,0,Java,Apache-2.0,apache-iceberg-1.12.0,85,,,,
 2026-08-23,apache/superset,visualisation,74428,18157,1535,627,1122317,0,Python,Apache-2.0,6.1.0,101,6.1.0,83,25.15,>=3.10
 2026-08-24,apache/superset,visualisation,74447,18161,1535,632,1125144,0,Python,Apache-2.0,6.1.0,102,6.1.0,83,25.15,>=3.10
 2026-08-25,apache/superset,visualisation,74459,18162,1535,633,1123086,0,Python,Apache-2.0,6.1.0,103,6.1.0,83,25.15,>=3.10
@@ -817,7 +817,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,apache/superset,visualisation,76052,18727,1556,465,1655293,0,Python,Apache-2.0,6.1.0,222,6.1.0,83,25.15,>=3.10
 2026-12-22,apache/superset,visualisation,76089,18745,1601,443,1657369,0,Python,Apache-2.0,6.1.0,223,6.1.0,83,25.15,>=3.10
 2026-12-23,apache/superset,visualisation,76100,18750,1601,438,1657136,0,Python,Apache-2.0,6.1.0,224,6.1.0,83,25.15,>=3.10
-2026-12-24,apache/superset,visualisation,76106,18748,1600,458,1658218,0,Python,Apache-2.0,6.1.0,224,6.1.0,83,25.15,>=3.10
+2026-12-24,apache/superset,visualisation,76109,18753,1599,476,1661193,0,Python,Apache-2.0,6.1.0,224,6.1.0,83,25.15,>=3.10
 2026-08-23,dagster-io/dagster,data-engineering,16051,2255,155,2595,1460989,1,Python,Apache-2.0,1.13.19,2,1.13.19,739,7.03,"<3.15,>=3.10"
 2026-08-24,dagster-io/dagster,data-engineering,16058,2257,155,2592,1461170,0,Python,Apache-2.0,1.13.19,3,1.13.19,739,7.03,"<3.15,>=3.10"
 2026-08-25,dagster-io/dagster,data-engineering,16059,2258,155,2586,1461309,0,Python,Apache-2.0,1.13.19,4,1.13.19,739,7.03,"<3.15,>=3.10"
@@ -934,7 +934,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,dagster-io/dagster,data-engineering,16574,2508,157,2632,1548598,0,Python,Apache-2.0,1.13.35,3,1.13.35,755,6.14,"<3.15,>=3.11"
 2026-12-22,dagster-io/dagster,data-engineering,16579,2513,157,2642,1551319,0,Python,Apache-2.0,1.13.35,3,1.13.35,755,6.14,"<3.15,>=3.11"
 2026-12-23,dagster-io/dagster,data-engineering,16582,2515,157,2649,1551895,0,Python,Apache-2.0,1.13.35,4,1.13.35,755,6.14,"<3.15,>=3.11"
-2026-12-24,dagster-io/dagster,data-engineering,16582,2516,157,2647,1551895,0,Python,Apache-2.0,1.13.35,5,1.13.35,755,6.14,"<3.15,>=3.11"
+2026-12-24,dagster-io/dagster,data-engineering,16584,2520,157,2650,1551895,1,Python,Apache-2.0,1.13.35,5,1.13.35,755,6.14,"<3.15,>=3.11"
 2026-08-23,dbt-labs/dbt-core,data-engineering,13681,2518,161,1562,97359,0,Rust,Apache-2.0,v1.12.3,2,1.12.3,359,0.08,>=3.10
 2026-08-24,dbt-labs/dbt-core,data-engineering,13685,2520,161,1565,98474,0,Rust,Apache-2.0,v1.12.3,3,1.12.3,359,0.08,>=3.10
 2026-08-25,dbt-labs/dbt-core,data-engineering,13686,2523,161,1562,98902,0,Rust,Apache-2.0,v1.12.3,4,1.12.3,359,0.08,>=3.10
@@ -1051,7 +1051,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,dbt-labs/dbt-core,data-engineering,14332,2741,165,2122,151170,0,Rust,Apache-2.0,v2.0.15,18,1.12.8,380,1.1,>=3.10
 2026-12-22,dbt-labs/dbt-core,data-engineering,14340,2740,165,2127,152054,0,Rust,Apache-2.0,v2.0.15,19,1.12.8,380,1.1,>=3.10
 2026-12-23,dbt-labs/dbt-core,data-engineering,14340,2744,165,2146,152888,0,Rust,Apache-2.0,v2.0.15,20,1.12.8,380,1.1,>=3.10
-2026-12-24,dbt-labs/dbt-core,data-engineering,14342,2745,165,2146,152872,0,Rust,Apache-2.0,v2.0.15,20,1.12.8,380,1.1,>=3.10
+2026-12-24,dbt-labs/dbt-core,data-engineering,14345,2747,165,2149,152174,0,Rust,Apache-2.0,v2.0.15,21,1.12.8,380,1.1,>=3.10
 2026-08-23,delta-io/delta,data-engineering,8950,2159,236,929,56353,1,Scala,Apache-2.0,v4.4.0,3,,,,
 2026-08-24,delta-io/delta,data-engineering,8954,2160,236,930,56353,0,Scala,Apache-2.0,v4.4.0,4,,,,
 2026-08-25,delta-io/delta,data-engineering,8955,2162,236,934,56453,0,Scala,Apache-2.0,v4.4.0,5,,,,
@@ -1168,7 +1168,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,delta-io/delta,data-engineering,9112,2243,230,1102,65870,0,Scala,Apache-2.0,v4.5.0,9,,,,
 2026-12-22,delta-io/delta,data-engineering,9116,2243,230,1106,65830,0,Scala,Apache-2.0,v4.5.0,10,,,,
 2026-12-23,delta-io/delta,data-engineering,9115,2246,230,1106,66106,0,Scala,Apache-2.0,v4.5.0,11,,,,
-2026-12-24,delta-io/delta,data-engineering,9115,2247,230,1109,66118,0,Scala,Apache-2.0,v4.5.0,12,,,,
+2026-12-24,delta-io/delta,data-engineering,9116,2248,230,1108,66134,0,Scala,Apache-2.0,v4.5.0,12,,,,
 2026-08-23,django/django,web-backend,88752,34165,2280,469,282140,2,Python,BSD-3-Clause,,,6.1,441,12.79,>=3.12
 2026-08-24,django/django,web-backend,88776,34172,2280,472,282129,0,Python,BSD-3-Clause,,,6.1,441,12.79,>=3.12
 2026-08-25,django/django,web-backend,88968,34180,2280,472,282129,1,Python,BSD-3-Clause,,,6.1,441,12.79,>=3.12
@@ -1285,7 +1285,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,django/django,web-backend,90279,34505,2261,574,287273,3,Python,BSD-3-Clause,,,6.1.4,451,0.0,>=3.12
 2026-12-22,django/django,web-backend,90315,34521,2288,576,287167,0,Python,BSD-3-Clause,,,6.1.4,451,0.0,>=3.12
 2026-12-23,django/django,web-backend,90243,34530,2287,582,287167,1,Python,BSD-3-Clause,,,6.1.4,451,0.0,>=3.12
-2026-12-24,django/django,web-backend,90211,34471,2284,582,287167,1,Python,BSD-3-Clause,,,6.1.4,451,0.0,>=3.12
+2026-12-24,django/django,web-backend,90234,34473,2284,585,287167,1,Python,BSD-3-Clause,,,6.1.4,451,0.0,>=3.12
 2026-08-23,dmlc/xgboost,machine-learning,28688,8890,883,422,38298,0,C++,Apache-2.0,v3.4.1,8,3.4.1,97,29.79,>=3.12
 2026-08-24,dmlc/xgboost,machine-learning,28690,8890,883,420,38328,0,C++,Apache-2.0,v3.4.1,9,3.4.1,97,29.79,>=3.12
 2026-08-25,dmlc/xgboost,machine-learning,28689,8890,883,420,38339,0,C++,Apache-2.0,v3.4.1,10,3.4.1,97,29.79,>=3.12
@@ -1402,7 +1402,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,dmlc/xgboost,machine-learning,29109,9024,889,469,39729,0,C++,Apache-2.0,v3.5.0,0,3.5.0,98,31.44,>=3.12
 2026-12-22,dmlc/xgboost,machine-learning,29141,9042,926,478,39756,0,C++,Apache-2.0,v3.5.0,1,3.5.0,98,31.44,>=3.12
 2026-12-23,dmlc/xgboost,machine-learning,29145,9044,926,478,39764,0,C++,Apache-2.0,v3.5.0,2,3.5.0,98,31.44,>=3.12
-2026-12-24,dmlc/xgboost,machine-learning,29211,9049,925,479,39764,0,C++,Apache-2.0,v3.5.0,2,3.5.0,98,31.44,>=3.12
+2026-12-24,dmlc/xgboost,machine-learning,29232,9050,925,481,39764,1,C++,Apache-2.0,v3.5.0,3,3.5.0,98,31.44,>=3.12
 2026-08-23,duckdb/duckdb,data-engineering,40549,3599,268,819,498959,1,C++,MIT,v1.5.5,32,1.5.5,128,0.57,>=3.10.0
 2026-08-24,duckdb/duckdb,data-engineering,40575,3603,268,822,500249,0,C++,MIT,v1.5.5,33,1.5.5,128,0.57,>=3.10.0
 2026-08-25,duckdb/duckdb,data-engineering,40608,3606,268,811,500928,0,C++,MIT,v1.5.5,34,1.5.5,128,0.57,>=3.10.0
@@ -1519,7 +1519,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,duckdb/duckdb,data-engineering,44223,4376,302,1251,626968,0,C++,MIT,v2.0.1,31,2.0.1,175,1.53,>=3.11.0
 2026-12-22,duckdb/duckdb,data-engineering,44294,4403,332,1278,628126,0,C++,MIT,v2.0.1,32,2.0.1,175,1.53,>=3.11.0
 2026-12-23,duckdb/duckdb,data-engineering,44354,4412,332,1281,629147,0,C++,MIT,v2.0.1,33,2.0.1,175,1.53,>=3.11.0
-2026-12-24,duckdb/duckdb,data-engineering,44359,4404,332,1302,629147,0,C++,MIT,v2.0.1,33,2.0.1,175,1.53,>=3.11.0
+2026-12-24,duckdb/duckdb,data-engineering,44383,4405,333,1295,629495,0,C++,MIT,v2.0.1,34,2.0.1,175,1.53,>=3.11.0
 2026-08-23,encode/httpx,web-backend,15430,1257,139,143,8594,147,Python,BSD-3-Clause,0.28.1,625,0.28.1,76,41.98,>=3.8
 2026-08-24,encode/httpx,web-backend,15431,1257,140,143,8594,148,Python,BSD-3-Clause,0.28.1,626,0.28.1,76,41.98,>=3.8
 2026-08-25,encode/httpx,web-backend,15435,1257,140,143,8594,149,Python,BSD-3-Clause,0.28.1,627,0.28.1,76,41.98,>=3.8
@@ -1636,7 +1636,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,encode/httpx,web-backend,16093,1663,189,239,9020,25,Python,BSD-3-Clause,0.29.0,25,0.29.0,78,41.98,>=3.10
 2026-12-22,encode/httpx,web-backend,16130,1682,229,249,9020,26,Python,BSD-3-Clause,0.29.0,26,0.29.0,78,41.98,>=3.10
 2026-12-23,encode/httpx,web-backend,16135,1683,230,250,9020,27,Python,BSD-3-Clause,0.29.0,27,0.29.0,78,41.98,>=3.10
-2026-12-24,encode/httpx,web-backend,16139,1678,230,252,9020,27,Python,BSD-3-Clause,0.29.0,27,0.29.0,78,41.98,>=3.10
+2026-12-24,encode/httpx,web-backend,16151,1680,230,253,9020,28,Python,BSD-3-Clause,0.29.0,28,0.29.0,78,41.98,>=3.10
 2026-08-23,fastapi/fastapi,web-backend,101787,9807,767,79,55589,4,Python,MIT,0.141.1,25,0.141.1,317,0.07,>=3.10
 2026-08-24,fastapi/fastapi,web-backend,101820,9811,767,76,55589,5,Python,MIT,0.141.1,26,0.141.1,317,0.07,>=3.10
 2026-08-25,fastapi/fastapi,web-backend,101841,9817,765,77,55047,0,Python,MIT,0.141.1,27,0.141.1,317,0.07,>=3.10
@@ -1753,7 +1753,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,fastapi/fastapi,web-backend,105622,10348,798,42,61038,0,Python,MIT,0.168.4,0,0.168.4,380,2.81,>=3.11
 2026-12-22,fastapi/fastapi,web-backend,105657,10359,834,42,62056,0,Python,MIT,0.168.4,1,0.168.4,380,2.81,>=3.11
 2026-12-23,fastapi/fastapi,web-backend,105590,10362,835,43,62056,1,Python,MIT,0.168.4,2,0.168.4,380,2.81,>=3.11
-2026-12-24,fastapi/fastapi,web-backend,105576,10355,835,43,62056,1,Python,MIT,0.168.4,2,0.168.4,380,2.81,>=3.11
+2026-12-24,fastapi/fastapi,web-backend,105603,10359,836,46,60536,0,Python,MIT,0.168.4,3,0.168.4,380,2.81,>=3.11
 2026-08-23,gradio-app/gradio,visualisation,43407,3579,196,174,358370,1,Python,Apache-2.0,gradio@6.25.0,3,6.25.0,674,5.81,>=3.10
 2026-08-24,gradio-app/gradio,visualisation,43413,3579,196,169,358892,0,Python,Apache-2.0,gradio@6.25.0,4,6.25.0,674,5.81,>=3.10
 2026-08-25,gradio-app/gradio,visualisation,43418,3581,196,168,358502,0,Python,Apache-2.0,gradio@6.26.0,0,6.26.0,675,5.81,>=3.10
@@ -1870,7 +1870,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,gradio-app/gradio,visualisation,44363,3727,224,128,142820,0,Python,Apache-2.0,gradio@6.34.0,4,6.34.0,686,11.25,>=3.10
 2026-12-22,gradio-app/gradio,visualisation,44398,3739,273,131,142904,0,Python,Apache-2.0,gradio@6.34.0,4,6.34.0,686,11.25,>=3.10
 2026-12-23,gradio-app/gradio,visualisation,44404,3745,273,131,142868,0,Python,Apache-2.0,gradio@6.34.0,5,6.34.0,686,11.25,>=3.10
-2026-12-24,gradio-app/gradio,visualisation,44405,3747,273,132,142868,0,Python,Apache-2.0,gradio@6.34.0,6,6.34.0,686,11.25,>=3.10
+2026-12-24,gradio-app/gradio,visualisation,44407,3749,273,132,142868,1,Python,Apache-2.0,gradio@6.34.0,6,6.34.0,686,11.25,>=3.10
 2026-08-23,grafana/grafana,platform,76363,14619,1318,3338,1932621,0,TypeScript,AGPL-3.0,v13.2.0,5,,,,
 2026-08-24,grafana/grafana,platform,76391,14626,1318,3314,1934938,0,TypeScript,AGPL-3.0,v13.2.0,6,,,,
 2026-08-25,grafana/grafana,platform,76414,14636,1317,3311,1941569,0,TypeScript,AGPL-3.0,v13.2.0,7,,,,
@@ -1987,7 +1987,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,grafana/grafana,platform,78651,15109,1288,3114,2267939,0,Go,AGPL-3.0,v13.4.0,13,,,,
 2026-12-22,grafana/grafana,platform,78687,15134,1325,3111,2271115,0,Go,AGPL-3.0,v13.4.1,0,,,,
 2026-12-23,grafana/grafana,platform,78597,15135,1326,3113,2271748,0,Go,AGPL-3.0,v13.4.1,1,,,,
-2026-12-24,grafana/grafana,platform,78558,15117,1324,3122,2280856,0,Go,AGPL-3.0,v13.4.1,1,,,,
+2026-12-24,grafana/grafana,platform,78559,15119,1324,3143,2281712,0,Go,AGPL-3.0,v13.4.1,2,,,,
 2026-08-23,hashicorp/terraform,platform,49515,10610,1181,1915,357880,2,Go,NOASSERTION,v1.15.9,4,,,,
 2026-08-24,hashicorp/terraform,platform,49526,10611,1181,1914,357963,0,Go,NOASSERTION,v1.15.9,5,,,,
 2026-08-25,hashicorp/terraform,platform,49544,10615,1182,1913,358193,0,Go,NOASSERTION,v1.15.9,6,,,,
@@ -2104,7 +2104,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,hashicorp/terraform,platform,50544,10582,1148,1960,363037,0,Go,NOASSERTION,v1.17.3,19,,,,
 2026-12-22,hashicorp/terraform,platform,50593,10601,1197,1961,362932,0,Go,NOASSERTION,v1.17.3,20,,,,
 2026-12-23,hashicorp/terraform,platform,50609,10602,1197,1962,362962,0,Go,NOASSERTION,v1.17.3,21,,,,
-2026-12-24,hashicorp/terraform,platform,50592,10599,1197,1962,362962,0,Go,NOASSERTION,v1.17.3,21,,,,
+2026-12-24,hashicorp/terraform,platform,50603,10601,1197,1964,362962,0,Go,NOASSERTION,v1.17.3,22,,,,
 2026-08-23,huggingface/transformers,machine-learning,164365,34334,1226,2406,504343,0,Python,Apache-2.0,v5.15.1,4,5.15.1,239,4.41,>=3.10.0
 2026-08-24,huggingface/transformers,machine-learning,164396,34339,1226,2396,505054,0,Python,Apache-2.0,v5.15.1,5,5.15.1,239,4.41,>=3.10.0
 2026-08-25,huggingface/transformers,machine-learning,164432,34361,1228,2405,505723,0,Python,Apache-2.0,v5.15.1,6,5.15.1,239,4.41,>=3.10.0
@@ -2221,7 +2221,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,huggingface/transformers,machine-learning,170099,35560,1266,1210,600987,0,Python,Apache-2.0,v5.27.1,10,5.27.1,260,3.94,>=3.11.0
 2026-12-22,huggingface/transformers,machine-learning,170164,35581,1297,1205,599238,0,Python,Apache-2.0,v5.27.1,11,5.27.1,260,3.94,>=3.11.0
 2026-12-23,huggingface/transformers,machine-learning,170214,35599,1297,1239,601372,0,Python,Apache-2.0,v5.27.1,12,5.27.1,260,3.94,>=3.11.0
-2026-12-24,huggingface/transformers,machine-learning,170184,35595,1297,1249,601514,0,Python,Apache-2.0,v5.27.1,12,5.27.1,260,3.94,>=3.11.0
+2026-12-24,huggingface/transformers,machine-learning,170213,35599,1296,1246,601646,0,Python,Apache-2.0,v5.27.1,13,5.27.1,260,3.94,>=3.11.0
 2026-08-23,ibis-project/ibis,data-engineering,6639,753,86,524,195052,1,Python,Apache-2.0,12.0.0,197,12.0.0,166,7.0,>=3.10
 2026-08-24,ibis-project/ibis,data-engineering,6641,754,86,525,195052,2,Python,Apache-2.0,12.0.0,198,12.0.0,166,7.0,>=3.10
 2026-08-25,ibis-project/ibis,data-engineering,6641,755,86,528,195052,0,Python,Apache-2.0,12.0.0,199,12.0.0,166,7.0,>=3.10
@@ -2338,7 +2338,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,ibis-project/ibis,data-engineering,6722,809,83,605,195582,0,Python,Apache-2.0,12.0.0,317,12.0.0,166,7.0,>=3.10
 2026-12-22,ibis-project/ibis,data-engineering,6722,811,83,610,195586,0,Python,Apache-2.0,12.0.0,318,12.0.0,166,7.0,>=3.10
 2026-12-23,ibis-project/ibis,data-engineering,6722,812,83,612,195582,0,Python,Apache-2.0,12.0.0,319,12.0.0,166,7.0,>=3.10
-2026-12-24,ibis-project/ibis,data-engineering,6722,813,83,612,195622,0,Python,Apache-2.0,12.0.0,319,12.0.0,166,7.0,>=3.10
+2026-12-24,ibis-project/ibis,data-engineering,6722,814,83,612,195622,0,Python,Apache-2.0,12.0.0,320,12.0.0,166,7.0,>=3.10
 2026-08-23,kubernetes/kubernetes,platform,124924,43905,3258,3010,1510888,2,Go,Apache-2.0,v1.36.4,3,,,,
 2026-08-24,kubernetes/kubernetes,platform,124966,43913,3258,3027,1510888,3,Go,Apache-2.0,v1.36.4,4,,,,
 2026-08-25,kubernetes/kubernetes,platform,125181,43915,3260,3047,1510932,0,Go,Apache-2.0,v1.36.4,5,,,,
@@ -2455,7 +2455,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,kubernetes/kubernetes,platform,127859,44611,3245,3360,1571467,0,Go,Apache-2.0,v1.38.0,5,,,,
 2026-12-22,kubernetes/kubernetes,platform,127883,44632,3280,3313,1573142,0,Go,Apache-2.0,v1.38.0,6,,,,
 2026-12-23,kubernetes/kubernetes,platform,127823,44648,3278,3317,1573186,0,Go,Apache-2.0,v1.38.0,7,,,,
-2026-12-24,kubernetes/kubernetes,platform,127793,44597,3274,3271,1573217,0,Go,Apache-2.0,v1.38.0,7,,,,
+2026-12-24,kubernetes/kubernetes,platform,127817,44602,3273,3295,1573220,0,Go,Apache-2.0,v1.38.0,8,,,,
 2026-08-23,matplotlib/matplotlib,visualisation,23103,8450,580,1471,490225,0,Python,,v3.11.1,36,3.11.1,142,36.05,>=3.11
 2026-08-24,matplotlib/matplotlib,visualisation,23104,8453,580,1473,490225,1,Python,,v3.11.1,37,3.11.1,142,36.05,>=3.11
 2026-08-25,matplotlib/matplotlib,visualisation,23105,8452,580,1473,490040,0,Python,,v3.11.1,38,3.11.1,142,36.05,>=3.11
@@ -2572,7 +2572,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,matplotlib/matplotlib,visualisation,23590,8639,589,1500,494213,0,Python,,v3.11.2,101,3.11.2,143,36.05,>=3.11
 2026-12-22,matplotlib/matplotlib,visualisation,23615,8654,624,1504,494218,0,Python,,v3.11.2,102,3.11.2,143,36.05,>=3.11
 2026-12-23,matplotlib/matplotlib,visualisation,23616,8657,624,1505,494218,1,Python,,v3.11.2,103,3.11.2,143,36.05,>=3.11
-2026-12-24,matplotlib/matplotlib,visualisation,23574,8651,624,1506,494541,0,Python,,v3.11.2,104,3.11.2,143,36.05,>=3.11
+2026-12-24,matplotlib/matplotlib,visualisation,23575,8653,623,1506,494610,0,Python,,v3.11.2,104,3.11.2,143,36.05,>=3.11
 2026-08-23,microsoft/LightGBM,machine-learning,18708,4055,417,510,25485,0,C++,MIT,v4.7.0,35,4.7.0,38,101.11,>=3.10
 2026-08-24,microsoft/LightGBM,machine-learning,18710,4055,417,512,25514,0,C++,MIT,v4.7.0,36,4.7.0,38,101.11,>=3.10
 2026-08-25,microsoft/LightGBM,machine-learning,18711,4055,417,513,25515,0,C++,MIT,v4.7.0,37,4.7.0,38,101.11,>=3.10
@@ -2689,7 +2689,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,microsoft/LightGBM,machine-learning,19109,4142,414,556,26976,0,C++,MIT,v4.7.0,156,4.7.0,38,101.11,>=3.10
 2026-12-22,microsoft/LightGBM,machine-learning,19113,4141,414,556,27010,0,C++,MIT,v4.7.0,157,4.7.0,38,101.11,>=3.10
 2026-12-23,microsoft/LightGBM,machine-learning,19117,4140,414,556,27017,0,C++,MIT,v4.7.0,158,4.7.0,38,101.11,>=3.10
-2026-12-24,microsoft/LightGBM,machine-learning,19120,4141,414,560,27011,0,C++,MIT,v4.7.0,158,4.7.0,38,101.11,>=3.10
+2026-12-24,microsoft/LightGBM,machine-learning,19122,4142,414,560,27011,0,C++,MIT,v4.7.0,158,4.7.0,38,101.11,>=3.10
 2026-08-23,mlflow/mlflow,machine-learning,27630,6205,320,2068,1476997,0,Python,Apache-2.0,v3.15.1,20,3.15.1,184,9.76,>=3.10
 2026-08-24,mlflow/mlflow,machine-learning,27654,6212,320,2083,1476831,0,Python,Apache-2.0,v3.15.1,21,3.15.1,184,9.76,>=3.10
 2026-08-25,mlflow/mlflow,machine-learning,27675,6220,320,2073,1477412,0,Python,Apache-2.0,v3.15.1,22,3.15.1,184,9.76,>=3.10
@@ -2806,7 +2806,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,mlflow/mlflow,machine-learning,29322,6777,344,1292,1540988,0,Python,Apache-2.0,v3.19.0,0,3.19.0,201,2.69,>=3.11
 2026-12-22,mlflow/mlflow,machine-learning,29373,6793,373,1288,1541669,0,Python,Apache-2.0,v3.19.0,1,3.19.0,201,2.69,>=3.11
 2026-12-23,mlflow/mlflow,machine-learning,29386,6792,372,1290,1542991,0,Python,Apache-2.0,v3.19.0,2,3.19.0,201,2.69,>=3.11
-2026-12-24,mlflow/mlflow,machine-learning,29816,6813,373,1293,1542821,0,Python,Apache-2.0,v3.19.0,3,3.19.0,201,2.69,>=3.11
+2026-12-24,mlflow/mlflow,machine-learning,30055,6827,375,1300,1542373,0,Python,Apache-2.0,v3.19.0,3,3.19.0,201,2.69,>=3.11
 2026-08-23,open-telemetry/opentelemetry-collector,platform,7443,2213,89,707,73093,1,Go,Apache-2.0,v0.159.0,6,,,,
 2026-08-24,open-telemetry/opentelemetry-collector,platform,7448,2215,89,704,73023,0,Go,Apache-2.0,v0.159.0,7,,,,
 2026-08-25,open-telemetry/opentelemetry-collector,platform,7450,2217,90,699,73249,0,Go,Apache-2.0,v0.159.0,8,,,,
@@ -2923,7 +2923,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,open-telemetry/opentelemetry-collector,platform,7907,2428,92,733,124374,3,Go,Apache-2.0,v0.167.0,12,,,,
 2026-12-22,open-telemetry/opentelemetry-collector,platform,7915,2433,92,754,123269,0,Go,Apache-2.0,v0.167.0,13,,,,
 2026-12-23,open-telemetry/opentelemetry-collector,platform,7923,2434,92,753,123246,0,Go,Apache-2.0,v0.167.0,14,,,,
-2026-12-24,open-telemetry/opentelemetry-collector,platform,7923,2435,92,753,123062,0,Go,Apache-2.0,v0.167.0,14,,,,
+2026-12-24,open-telemetry/opentelemetry-collector,platform,7924,2435,92,756,123062,0,Go,Apache-2.0,v0.167.0,14,,,,
 2026-08-23,optuna/optuna,machine-learning,14689,1378,122,16,23664,2,Python,MIT,v4.9.0,83,4.9.0,78,63.0,>=3.9
 2026-08-24,optuna/optuna,machine-learning,14698,1380,122,16,23664,3,Python,MIT,v4.9.0,84,4.9.0,78,63.0,>=3.9
 2026-08-25,optuna/optuna,machine-learning,14707,1381,122,18,23664,4,Python,MIT,v4.9.0,85,4.9.0,78,63.0,>=3.9
@@ -3040,7 +3040,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,optuna/optuna,machine-learning,15215,1533,141,52,24386,10,Python,MIT,v5.1.0,35,5.1.0,80,63.07,>=3.10
 2026-12-22,optuna/optuna,machine-learning,15257,1544,180,53,24386,11,Python,MIT,v5.1.0,36,5.1.0,80,63.07,>=3.10
 2026-12-23,optuna/optuna,machine-learning,15270,1545,180,53,24386,12,Python,MIT,v5.1.0,37,5.1.0,80,63.07,>=3.10
-2026-12-24,optuna/optuna,machine-learning,15269,1546,180,54,24386,12,Python,MIT,v5.1.0,38,5.1.0,80,63.07,>=3.10
+2026-12-24,optuna/optuna,machine-learning,15275,1547,180,54,24386,13,Python,MIT,v5.1.0,38,5.1.0,80,63.07,>=3.10
 2026-08-23,pallets/flask,web-backend,72143,16945,2105,3,12368,6,Python,BSD-3-Clause,3.1.3,185,3.1.3,64,110.23,>=3.9
 2026-08-24,pallets/flask,web-backend,72148,16947,2105,3,12368,7,Python,BSD-3-Clause,3.1.3,186,3.1.3,64,110.23,>=3.9
 2026-08-25,pallets/flask,web-backend,72143,16947,2105,3,12368,8,Python,BSD-3-Clause,3.1.3,187,3.1.3,64,110.23,>=3.9
@@ -3157,7 +3157,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,pallets/flask,web-backend,73688,17376,2165,4,12227,52,Python,BSD-3-Clause,3.1.3,305,3.1.3,64,110.23,>=3.9
 2026-12-22,pallets/flask,web-backend,73711,17391,2195,4,12227,53,Python,BSD-3-Clause,3.1.3,306,3.1.3,64,110.23,>=3.9
 2026-12-23,pallets/flask,web-backend,73636,17395,2196,4,12227,54,Python,BSD-3-Clause,3.1.3,307,3.1.3,64,110.23,>=3.9
-2026-12-24,pallets/flask,web-backend,73628,17382,2196,4,12227,54,Python,BSD-3-Clause,3.1.3,308,3.1.3,64,110.23,>=3.9
+2026-12-24,pallets/flask,web-backend,73648,17383,2196,4,12227,55,Python,BSD-3-Clause,3.1.3,308,3.1.3,64,110.23,>=3.9
 2026-08-23,pandas-dev/pandas,data-engineering,49551,20285,1128,2782,408721,0,Python,BSD-3-Clause,v3.0.5,31,3.0.5,117,27.27,>=3.11
 2026-08-24,pandas-dev/pandas,data-engineering,49558,20288,1128,2773,408165,0,Python,BSD-3-Clause,v3.0.5,32,3.0.5,117,27.27,>=3.11
 2026-08-25,pandas-dev/pandas,data-engineering,49559,20287,1128,2773,408352,0,Python,BSD-3-Clause,v3.0.5,33,3.0.5,117,27.27,>=3.11
@@ -3274,7 +3274,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,pandas-dev/pandas,data-engineering,50882,20887,1145,1743,433162,0,Python,BSD-3-Clause,v3.1.2,21,3.1.2,122,26.09,>=3.11
 2026-12-22,pandas-dev/pandas,data-engineering,50942,20905,1180,1738,432881,0,Python,BSD-3-Clause,v3.1.2,22,3.1.2,122,26.09,>=3.11
 2026-12-23,pandas-dev/pandas,data-engineering,50959,20912,1180,1740,433628,0,Python,BSD-3-Clause,v3.1.2,23,3.1.2,122,26.09,>=3.11
-2026-12-24,pandas-dev/pandas,data-engineering,50914,20893,1180,1734,433700,0,Python,BSD-3-Clause,v3.1.2,23,3.1.2,122,26.09,>=3.11
+2026-12-24,pandas-dev/pandas,data-engineering,50919,20895,1180,1735,433700,0,Python,BSD-3-Clause,v3.1.2,23,3.1.2,122,26.09,>=3.11
 2026-08-23,plotly/plotly.py,visualisation,18751,2835,270,780,413474,1,Python,MIT,v6.9.0,45,6.9.0,319,35.85,>=3.8
 2026-08-24,plotly/plotly.py,visualisation,18753,2837,270,779,413533,0,Python,MIT,v6.9.0,46,6.9.0,319,35.85,>=3.8
 2026-08-25,plotly/plotly.py,visualisation,18753,2836,270,778,418521,0,Python,MIT,v7.0.0,0,7.0.0,320,35.85,>=3.8
@@ -3391,7 +3391,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,plotly/plotly.py,visualisation,18998,2954,269,745,433274,3,Python,MIT,v7.2.0,27,7.2.0,323,35.85,>=3.10
 2026-12-22,plotly/plotly.py,visualisation,18998,2953,269,745,433945,0,Python,MIT,v7.2.0,28,7.2.0,323,35.85,>=3.10
 2026-12-23,plotly/plotly.py,visualisation,18996,2956,269,743,440910,0,Python,MIT,v7.3.0,0,7.3.0,324,28.96,>=3.10
-2026-12-24,plotly/plotly.py,visualisation,18998,2956,269,743,440910,0,Python,MIT,v7.3.0,0,7.3.0,324,28.96,>=3.10
+2026-12-24,plotly/plotly.py,visualisation,19000,2957,269,742,440842,0,Python,MIT,v7.3.0,0,7.3.0,324,28.96,>=3.10
 2026-08-23,pola-rs/polars,data-engineering,39458,3040,216,2856,210356,0,Rust,MIT,rs-0.55.2,17,1.43.2,429,5.98,>=3.10
 2026-08-24,pola-rs/polars,data-engineering,39473,3045,216,2868,210929,0,Rust,MIT,py-1.44.0,0,1.44.0,430,6.32,>=3.10
 2026-08-25,pola-rs/polars,data-engineering,39483,3050,216,2857,211405,0,Rust,MIT,py-1.44.0,1,1.44.0,430,6.32,>=3.10
@@ -3508,7 +3508,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,pola-rs/polars,data-engineering,40846,3335,217,3026,253574,0,Rust,MIT,py-2.2.0,27,2.2.0,435,11.41,>=3.11
 2026-12-22,pola-rs/polars,data-engineering,40850,3337,217,3032,241303,0,Rust,MIT,py-2.2.0,28,2.2.0,435,11.41,>=3.11
 2026-12-23,pola-rs/polars,data-engineering,40866,3344,218,3052,242039,0,Rust,MIT,py-2.2.0,29,2.2.0,435,11.41,>=3.11
-2026-12-24,pola-rs/polars,data-engineering,40870,3345,218,3055,242070,0,Rust,MIT,py-2.2.0,29,2.2.0,435,11.41,>=3.11
+2026-12-24,pola-rs/polars,data-engineering,40885,3345,218,3043,240219,0,Rust,MIT,py-2.2.0,29,2.2.0,435,11.41,>=3.11
 2026-08-23,postgres/postgres,database,21878,5867,573,0,775496,0,C,NOASSERTION,,,,,,
 2026-08-24,postgres/postgres,database,21884,5873,573,0,774131,0,C,NOASSERTION,,,,,,
 2026-08-25,postgres/postgres,database,21893,5873,573,0,774825,0,C,NOASSERTION,,,,,,
@@ -3625,7 +3625,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,postgres/postgres,database,23261,6108,592,0,842374,0,C,NOASSERTION,,,,,,
 2026-12-22,postgres/postgres,database,23308,6125,635,0,841443,0,C,NOASSERTION,,,,,,
 2026-12-23,postgres/postgres,database,23320,6127,635,0,841725,0,C,NOASSERTION,,,,,,
-2026-12-24,postgres/postgres,database,23325,6120,635,0,841728,0,C,NOASSERTION,,,,,,
+2026-12-24,postgres/postgres,database,23328,6120,635,0,841728,0,C,NOASSERTION,,,,,,
 2026-08-23,prometheus/prometheus,platform,65785,10785,1161,922,288100,0,Go,Apache-2.0,v3.14.0,5,,,,
 2026-08-24,prometheus/prometheus,platform,65801,10790,1161,919,288915,0,Go,Apache-2.0,v3.14.0,6,,,,
 2026-08-25,prometheus/prometheus,platform,65816,10796,1161,904,288325,0,Go,Apache-2.0,v3.14.0,7,,,,
@@ -3742,7 +3742,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,prometheus/prometheus,platform,68486,11164,1149,1297,300302,0,Go,Apache-2.0,v3.17.0,10,,,,
 2026-12-22,prometheus/prometheus,platform,68529,11183,1183,1306,300472,0,Go,Apache-2.0,v3.17.0,11,,,,
 2026-12-23,prometheus/prometheus,platform,68437,11185,1183,1307,301059,0,Go,Apache-2.0,v3.17.0,12,,,,
-2026-12-24,prometheus/prometheus,platform,68419,11184,1182,1301,300540,0,Go,Apache-2.0,v3.17.0,12,,,,
+2026-12-24,prometheus/prometheus,platform,68422,11185,1182,1297,300729,0,Go,Apache-2.0,v3.17.0,13,,,,
 2026-08-23,pydantic/pydantic,web-backend,28596,2889,159,582,437264,2,Python,MIT,v2.13.4,109,2.13.4,204,13.17,>=3.9
 2026-08-24,pydantic/pydantic,web-backend,28607,2893,160,576,436840,0,Python,MIT,v2.13.4,110,2.13.4,204,13.17,>=3.9
 2026-08-25,pydantic/pydantic,web-backend,28613,2898,160,578,437128,0,Python,MIT,v2.13.4,111,2.13.4,204,13.17,>=3.9
@@ -3859,7 +3859,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,pydantic/pydantic,web-backend,30026,3380,222,665,474846,3,Python,MIT,v2.14.4,32,2.14.4,212,14.15,>=3.10
 2026-12-22,pydantic/pydantic,web-backend,30062,3401,268,659,474911,0,Python,MIT,v2.14.4,33,2.14.4,212,14.15,>=3.10
 2026-12-23,pydantic/pydantic,web-backend,30091,3400,268,662,474911,1,Python,MIT,v2.14.4,34,2.14.4,212,14.15,>=3.10
-2026-12-24,pydantic/pydantic,web-backend,30310,3412,268,664,474911,1,Python,MIT,v2.14.4,34,2.14.4,212,14.15,>=3.10
+2026-12-24,pydantic/pydantic,web-backend,30429,3413,269,664,474822,0,Python,MIT,v2.14.4,35,2.14.4,212,14.15,>=3.10
 2026-08-23,pytorch/pytorch,machine-learning,102556,28962,1805,17302,1497605,0,Python,NOASSERTION,v2.13.0,46,2.13.0,49,42.13,>=3.10
 2026-08-24,pytorch/pytorch,machine-learning,102576,28969,1805,17303,1495727,0,Python,NOASSERTION,v2.13.0,47,2.13.0,49,42.13,>=3.10
 2026-08-25,pytorch/pytorch,machine-learning,102587,28978,1804,17331,1501587,0,Python,NOASSERTION,v2.13.0,48,2.13.0,49,42.13,>=3.10
@@ -3976,7 +3976,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,pytorch/pytorch,machine-learning,106221,30355,1797,19548,1805954,0,Python,NOASSERTION,v2.16.0,4,2.16.0,53,40.85,>=3.11
 2026-12-22,pytorch/pytorch,machine-learning,106265,30367,1837,19574,1802869,0,Python,NOASSERTION,v2.16.0,5,2.16.0,53,40.85,>=3.11
 2026-12-23,pytorch/pytorch,machine-learning,106303,30384,1836,19594,1807017,0,Python,NOASSERTION,v2.16.0,6,2.16.0,53,40.85,>=3.11
-2026-12-24,pytorch/pytorch,machine-learning,106281,30344,1833,19616,1806800,0,Python,NOASSERTION,v2.16.0,6,2.16.0,53,40.85,>=3.11
+2026-12-24,pytorch/pytorch,machine-learning,106303,30352,1833,19648,1808447,0,Python,NOASSERTION,v2.16.0,6,2.16.0,53,40.85,>=3.11
 2026-08-23,questdb/questdb,database,17271,1639,134,920,1979991,0,Java,Apache-2.0,10.0.0,17,,,,
 2026-08-24,questdb/questdb,database,17275,1640,134,930,1980457,0,Java,Apache-2.0,10.0.1,0,,,,
 2026-08-25,questdb/questdb,database,17279,1639,134,937,1985399,0,Java,Apache-2.0,10.0.1,1,,,,
@@ -4093,7 +4093,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,questdb/questdb,database,17610,1728,135,1692,2308833,0,Java,Apache-2.0,10.4.0,3,,,,
 2026-12-22,questdb/questdb,database,17610,1728,135,1699,2315840,0,Java,Apache-2.0,10.4.0,4,,,,
 2026-12-23,questdb/questdb,database,17610,1728,135,1700,2315429,0,Java,Apache-2.0,10.4.0,5,,,,
-2026-12-24,questdb/questdb,database,17611,1728,135,1700,2316527,0,Java,Apache-2.0,10.4.0,5,,,,
+2026-12-24,questdb/questdb,database,17613,1728,135,1701,2318020,0,Java,Apache-2.0,10.4.0,6,,,,
 2026-08-23,ray-project/ray,machine-learning,43583,7955,479,3517,784918,0,Python,Apache-2.0,ray-2.58.0,0,2.58.0,132,21.65,>=3.10
 2026-08-24,ray-project/ray,machine-learning,43599,7961,479,3525,786006,0,Python,Apache-2.0,ray-2.58.0,1,2.58.0,132,21.65,>=3.10
 2026-08-25,ray-project/ray,machine-learning,43609,7965,479,3531,786296,0,Python,Apache-2.0,ray-2.58.0,2,2.58.0,132,21.65,>=3.10
@@ -4210,7 +4210,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,ray-project/ray,machine-learning,44580,8426,495,3932,899873,0,Python,Apache-2.0,ray-2.61.0,16,2.61.0,142,4.75,>=3.10
 2026-12-22,ray-project/ray,machine-learning,44619,8453,528,3942,900766,0,Python,Apache-2.0,ray-2.61.0,17,2.61.0,142,4.75,>=3.10
 2026-12-23,ray-project/ray,machine-learning,44624,8455,528,3966,900661,0,Python,Apache-2.0,ray-2.61.0,18,2.61.0,142,4.75,>=3.10
-2026-12-24,ray-project/ray,machine-learning,44629,8458,528,3972,900933,0,Python,Apache-2.0,ray-2.61.0,19,2.61.0,142,4.75,>=3.10
+2026-12-24,ray-project/ray,machine-learning,44637,8464,528,3985,900621,0,Python,Apache-2.0,ray-2.61.0,19,2.61.0,142,4.75,>=3.10
 2026-08-23,redis/redis,database,76086,24760,2481,2907,215643,0,C,NOASSERTION,8.10.1,6,,,,
 2026-08-24,redis/redis,database,76096,24761,2480,2912,215650,0,C,NOASSERTION,8.10.1,7,,,,
 2026-08-25,redis/redis,database,76110,24765,2481,2919,215743,0,C,NOASSERTION,8.10.1,8,,,,
@@ -4327,7 +4327,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,redis/redis,database,78111,24995,2514,3212,224172,3,C,NOASSERTION,8.12.2,13,,,,
 2026-12-22,redis/redis,database,78121,25007,2552,3214,224329,0,C,NOASSERTION,8.12.2,14,,,,
 2026-12-23,redis/redis,database,78032,25011,2553,3219,224329,1,C,NOASSERTION,8.12.2,15,,,,
-2026-12-24,redis/redis,database,78015,24995,2552,3225,224329,1,C,NOASSERTION,8.12.2,15,,,,
+2026-12-24,redis/redis,database,78035,24995,2552,3236,224314,0,C,NOASSERTION,8.12.2,16,,,,
 2026-08-23,scikit-learn/scikit-learn,machine-learning,67030,27303,2124,2125,186995,2,Python,BSD-3-Clause,1.9.0,82,1.9.0,75,42.42,>=3.11
 2026-08-24,scikit-learn/scikit-learn,machine-learning,67054,27308,2124,2126,186706,0,Python,BSD-3-Clause,1.9.0,83,1.9.0,75,42.42,>=3.11
 2026-08-25,scikit-learn/scikit-learn,machine-learning,67062,27312,2124,2123,186780,0,Python,BSD-3-Clause,1.9.0,84,1.9.0,75,42.42,>=3.11
@@ -4444,7 +4444,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,scikit-learn/scikit-learn,machine-learning,68635,27827,2137,2214,188819,0,Python,BSD-3-Clause,1.10.0,11,1.10.0,78,53.01,>=3.12
 2026-12-22,scikit-learn/scikit-learn,machine-learning,68686,27845,2165,2218,188823,0,Python,BSD-3-Clause,1.10.0,12,1.10.0,78,53.01,>=3.12
 2026-12-23,scikit-learn/scikit-learn,machine-learning,68699,27853,2165,2223,188843,0,Python,BSD-3-Clause,1.10.0,13,1.10.0,78,53.01,>=3.12
-2026-12-24,scikit-learn/scikit-learn,machine-learning,68673,27841,2165,2223,188833,0,Python,BSD-3-Clause,1.10.0,14,1.10.0,78,53.01,>=3.12
+2026-12-24,scikit-learn/scikit-learn,machine-learning,68680,27844,2165,2230,188833,0,Python,BSD-3-Clause,1.10.0,14,1.10.0,78,53.01,>=3.12
 2026-08-23,streamlit/streamlit,visualisation,45598,4360,332,1188,1075287,0,Python,Apache-2.0,1.62.0,3,1.62.0,271,13.98,>=3.10
 2026-08-24,streamlit/streamlit,visualisation,45601,4361,332,1195,1076502,0,Python,Apache-2.0,1.62.0,4,1.62.0,271,13.98,>=3.10
 2026-08-25,streamlit/streamlit,visualisation,45609,4365,332,1195,1077108,0,Python,Apache-2.0,1.62.0,5,1.62.0,271,13.98,>=3.10
@@ -4561,7 +4561,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,streamlit/streamlit,visualisation,46867,4485,354,1216,1326060,0,Python,Apache-2.0,1.69.0,0,1.69.0,279,14.15,>=3.11
 2026-12-22,streamlit/streamlit,visualisation,46913,4507,387,1192,1327925,0,Python,Apache-2.0,1.69.0,1,1.69.0,279,14.15,>=3.11
 2026-12-23,streamlit/streamlit,visualisation,46940,4506,387,1202,1331019,0,Python,Apache-2.0,1.69.0,2,1.69.0,279,14.15,>=3.11
-2026-12-24,streamlit/streamlit,visualisation,46946,4506,387,1206,1332440,0,Python,Apache-2.0,1.69.0,2,1.69.0,279,14.15,>=3.11
+2026-12-24,streamlit/streamlit,visualisation,46955,4507,387,1205,1333004,0,Python,Apache-2.0,1.69.0,2,1.69.0,279,14.15,>=3.11
 2026-08-23,timescale/timescaledb,database,23402,1139,307,394,64343,2,C,NOASSERTION,2.29.2,5,,,,
 2026-08-24,timescale/timescaledb,database,23404,1139,307,393,63993,0,C,NOASSERTION,2.29.2,6,,,,
 2026-08-25,timescale/timescaledb,database,23418,1139,307,395,64059,0,C,NOASSERTION,2.29.2,7,,,,
@@ -4678,7 +4678,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,timescale/timescaledb,database,23995,1199,309,469,69684,1,C,NOASSERTION,2.32.3,11,,,,
 2026-12-22,timescale/timescaledb,database,23996,1199,310,469,69684,2,C,NOASSERTION,2.32.3,12,,,,
 2026-12-23,timescale/timescaledb,database,24003,1200,310,471,69684,3,C,NOASSERTION,2.32.3,13,,,,
-2026-12-24,timescale/timescaledb,database,24004,1201,310,473,69684,0,C,NOASSERTION,2.32.3,13,,,,
+2026-12-24,timescale/timescaledb,database,24005,1201,310,473,69684,0,C,NOASSERTION,2.32.3,13,,,,
 2026-08-23,unionai-oss/pandera,data-engineering,4439,435,21,444,5994,0,Python,MIT,v0.32.1,55,0.32.1,123,10.58,>=3.10
 2026-08-24,unionai-oss/pandera,data-engineering,4442,435,21,444,5994,1,Python,MIT,v0.32.1,56,0.32.1,123,10.58,>=3.10
 2026-08-25,unionai-oss/pandera,data-engineering,4442,435,21,445,5997,0,Python,MIT,v0.32.1,57,0.32.1,123,10.58,>=3.10
@@ -4795,7 +4795,7 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,unionai-oss/pandera,data-engineering,4572,582,21,563,6908,2,Python,MIT,v0.37.1,4,0.37.1,131,16.05,>=3.10
 2026-12-22,unionai-oss/pandera,data-engineering,4574,583,21,564,6908,3,Python,MIT,v0.37.1,5,0.37.1,131,16.05,>=3.10
 2026-12-23,unionai-oss/pandera,data-engineering,4574,589,21,574,6908,4,Python,MIT,v0.37.1,6,0.37.1,131,16.05,>=3.10
-2026-12-24,unionai-oss/pandera,data-engineering,4574,590,21,578,6908,4,Python,MIT,v0.37.1,6,0.37.1,131,16.05,>=3.10
+2026-12-24,unionai-oss/pandera,data-engineering,4574,593,21,582,6908,5,Python,MIT,v0.37.1,6,0.37.1,131,16.05,>=3.10
 2026-08-23,valkey-io/valkey,database,26951,1297,128,878,229404,0,C,BSD-3-Clause,9.1.1,32,,,,
 2026-08-24,valkey-io/valkey,database,26964,1298,128,878,230036,0,C,BSD-3-Clause,9.1.1,33,,,,
 2026-08-25,valkey-io/valkey,database,26980,1298,129,880,231632,0,C,BSD-3-Clause,9.1.1,34,,,,
@@ -4912,4 +4912,4 @@ date,repo,category,stars,forks,watchers,open_issues,size_kb,days_since_push,lang
 2026-12-21,valkey-io/valkey,database,28105,1583,152,1271,329152,0,C,BSD-3-Clause,9.2.2,12,,,,
 2026-12-22,valkey-io/valkey,database,28141,1603,193,1275,330213,0,C,BSD-3-Clause,9.2.2,13,,,,
 2026-12-23,valkey-io/valkey,database,28151,1612,192,1291,330857,0,C,BSD-3-Clause,9.2.2,14,,,,
-2026-12-24,valkey-io/valkey,database,28154,1609,192,1298,331527,0,C,BSD-3-Clause,9.2.2,15,,,,
+2026-12-24,valkey-io/valkey,database,28155,1610,192,1304,331584,0,C,BSD-3-Clause,9.2.2,15,,,,
