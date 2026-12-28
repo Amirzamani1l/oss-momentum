@@ -138,7 +138,7 @@ not fail a run whose data has already merged.
 
 ## Ecosystem Radar
 
-_Last run: **2026-12-27 21:31 UTC** · 42 projects · 5,040 observations · 120 days of history (2026-08-23 → 2026-12-27)_
+_Last run: **2026-12-28 08:01 UTC** · 42 projects · 5,082 observations · 121 days of history (2026-08-23 → 2026-12-28)_
 
 ![Category momentum](charts/categories.svg)
 
@@ -146,37 +146,37 @@ _Last run: **2026-12-27 21:31 UTC** · 42 projects · 5,040 observations · 120 
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 30,620 | +1,637 | 5.65% | 4.22 |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 30,516 | +845 | 2.85% | 1.77 |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 44,523 | +1,139 | 2.63% | 1.58 |
-| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,202 | +340 | 2.14% | 1.15 |
-| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,381 | +423 | 1.84% | 0.89 |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,930 | +117 | 1.50% | 0.59 |
-| [optuna/optuna](https://github.com/optuna/optuna) | Machine learning | 15,312 | +227 | 1.50% | 0.59 |
-| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | Databases | 51,798 | +630 | 1.23% | 0.36 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 30,675 | +1,668 | 5.75% | 4.44 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 30,522 | +801 | 2.70% | 1.70 |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 44,543 | +1,079 | 2.48% | 1.50 |
+| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,206 | +328 | 2.07% | 1.13 |
+| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,389 | +400 | 1.74% | 0.84 |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,932 | +114 | 1.46% | 0.59 |
+| [optuna/optuna](https://github.com/optuna/optuna) | Machine learning | 15,314 | +215 | 1.42% | 0.55 |
+| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | Databases | 51,806 | +585 | 1.14% | 0.30 |
 
 
 ### Losing momentum (30d)
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [pallets/flask](https://github.com/pallets/flask) | Web & backend | 73,805 | -1,488 | -1.98% | -2.45 |
-| [django/django](https://github.com/django/django) | Web & backend | 90,403 | -1,516 | -1.65% | -2.16 |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 127,944 | -1,433 | -1.11% | -1.69 |
-| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,541 | +19 | 0.18% | -0.56 |
-| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,721 | +12 | 0.18% | -0.56 |
+| [pallets/flask](https://github.com/pallets/flask) | Web & backend | 73,816 | -1,371 | -1.82% | -2.36 |
+| [django/django](https://github.com/django/django) | Web & backend | 90,412 | -1,320 | -1.44% | -2.02 |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 127,950 | -1,317 | -1.02% | -1.64 |
+| [ibis-project/ibis](https://github.com/ibis-project/ibis) | Data engineering | 6,722 | +12 | 0.18% | -0.56 |
+| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,542 | +20 | 0.19% | -0.55 |
 
 
 ### Categories
 
 | Category | Projects | Stars | 30d | Median growth | Stale |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Machine learning | 8 | 484,637 | +4,656 | 0.64% | 0 |
-| Data engineering | 12 | 287,312 | +2,965 | 0.72% | 0 |
-| Databases | 6 | 223,152 | +1,901 | 0.76% | 0 |
-| Visualisation & apps | 6 | 220,762 | +1,421 | 0.50% | 0 |
-| Platform & DevOps | 5 | 333,619 | -40 | 0.61% | 0 |
-| Web & backend | 5 | 316,726 | -1,077 | 0.71% | 1 |
+| Machine learning | 8 | 484,747 | +4,807 | 0.70% | 0 |
+| Data engineering | 12 | 287,369 | +2,824 | 0.68% | 0 |
+| Databases | 6 | 223,181 | +1,918 | 0.78% | 0 |
+| Visualisation & apps | 6 | 220,789 | +1,329 | 0.44% | 0 |
+| Platform & DevOps | 5 | 333,650 | -5 | 0.53% | 0 |
+| Web & backend | 5 | 316,772 | -729 | 0.79% | 1 |
 
 
 ### Watchlist
@@ -184,13 +184,13 @@ _Last run: **2026-12-27 21:31 UTC** · 42 projects · 5,040 observations · 120 
 | Project | Days since push | Open issues / 1k stars | Flag |
 | --- | ---: | ---: | --- |
 | [pallets/flask](https://github.com/pallets/flask) | 58 | 0.05 | stalled |
-| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 4 | 38.82 | issue load |
-| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 4 | 160.05 | issue load |
-| [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 3 | 32.62 | issue load |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 3 | 31.29 | issue load |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 3 | 95.96 | issue load |
-| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 2 | 63.95 | issue load |
-| [plotly/plotly.py](https://github.com/plotly/plotly.py) | 2 | 39.04 | issue load |
+| [hashicorp/terraform](https://github.com/hashicorp/terraform) | 4 | 38.81 | issue load |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 4 | 96.19 | issue load |
+| [scikit-learn/scikit-learn](https://github.com/scikit-learn/scikit-learn) | 4 | 32.64 | issue load |
+| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 4 | 160.02 | issue load |
+| [plotly/plotly.py](https://github.com/plotly/plotly.py) | 3 | 39.03 | issue load |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 3 | 31.36 | issue load |
+| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 2 | 63.94 | issue load |
 
 
 _Generated automatically. Methodology in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)._
