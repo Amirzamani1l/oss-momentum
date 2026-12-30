@@ -138,7 +138,7 @@ not fail a run whose data has already merged.
 
 ## Ecosystem Radar
 
-_Last run: **2026-12-30 17:18 UTC** · 42 projects · 5,166 observations · 123 days of history (2026-08-23 → 2026-12-30)_
+_Last run: **2026-12-30 22:52 UTC** · 42 projects · 5,166 observations · 123 days of history (2026-08-23 → 2026-12-30)_
 
 ![Category momentum](charts/categories.svg)
 
@@ -146,51 +146,51 @@ _Last run: **2026-12-30 17:18 UTC** · 42 projects · 5,166 observations · 123 
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 30,910 | +1,873 | 6.45% | 4.66 |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 30,562 | +805 | 2.71% | 1.57 |
-| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 44,664 | +1,138 | 2.61% | 1.49 |
-| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,242 | +343 | 2.16% | 1.12 |
-| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,403 | +384 | 1.67% | 0.72 |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,935 | +112 | 1.43% | 0.52 |
-| [optuna/optuna](https://github.com/optuna/optuna) | Machine learning | 15,319 | +200 | 1.32% | 0.43 |
-| [streamlit/streamlit](https://github.com/streamlit/streamlit) | Visualisation & apps | 47,094 | +522 | 1.12% | 0.26 |
+| [mlflow/mlflow](https://github.com/mlflow/mlflow) | Machine learning | 30,911 | +1,874 | 6.45% | 4.66 |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | Web & backend | 30,568 | +811 | 2.73% | 1.58 |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | Data engineering | 44,671 | +1,145 | 2.63% | 1.50 |
+| [encode/httpx](https://github.com/encode/httpx) | Web & backend | 16,243 | +344 | 2.16% | 1.11 |
+| [postgres/postgres](https://github.com/postgres/postgres) | Databases | 23,407 | +388 | 1.69% | 0.72 |
+| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | Platform & DevOps | 7,935 | +112 | 1.43% | 0.51 |
+| [optuna/optuna](https://github.com/optuna/optuna) | Machine learning | 15,319 | +200 | 1.32% | 0.42 |
+| [streamlit/streamlit](https://github.com/streamlit/streamlit) | Visualisation & apps | 47,103 | +531 | 1.14% | 0.27 |
 
 
 ### Losing momentum (30d)
 
 | Project | Category | Stars | 30d | Growth | Momentum |
 | --- | --- | ---: | ---: | ---: | ---: |
-| [pallets/flask](https://github.com/pallets/flask) | Web & backend | 73,847 | -1,477 | -1.96% | -2.28 |
-| [django/django](https://github.com/django/django) | Web & backend | 90,451 | -1,393 | -1.52% | -1.92 |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 128,037 | -1,371 | -1.06% | -1.54 |
-| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,542 | +18 | 0.17% | -0.52 |
-| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | Visualisation & apps | 23,607 | +46 | 0.20% | -0.50 |
+| [pallets/flask](https://github.com/pallets/flask) | Web & backend | 73,862 | -1,462 | -1.94% | -2.28 |
+| [django/django](https://github.com/django/django) | Web & backend | 90,456 | -1,388 | -1.51% | -1.92 |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | Platform & DevOps | 128,053 | -1,355 | -1.05% | -1.54 |
+| [altair-viz/altair](https://github.com/altair-viz/altair) | Visualisation & apps | 10,542 | +18 | 0.17% | -0.53 |
+| [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | Visualisation & apps | 23,607 | +46 | 0.20% | -0.51 |
 
 
 ### Categories
 
 | Category | Projects | Stars | 30d | Median growth | Stale |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Machine learning | 8 | 485,216 | +4,930 | 0.68% | 0 |
-| Data engineering | 12 | 287,601 | +2,849 | 0.72% | 0 |
-| Databases | 6 | 223,274 | +1,749 | 0.70% | 0 |
-| Visualisation & apps | 6 | 220,860 | +1,305 | 0.43% | 0 |
-| Platform & DevOps | 5 | 333,844 | -219 | 0.52% | 0 |
-| Web & backend | 5 | 317,040 | -901 | 0.78% | 1 |
+| Machine learning | 8 | 485,243 | +4,957 | 0.69% | 0 |
+| Data engineering | 12 | 287,626 | +2,874 | 0.72% | 0 |
+| Databases | 6 | 223,301 | +1,776 | 0.72% | 0 |
+| Visualisation & apps | 6 | 220,876 | +1,321 | 0.44% | 0 |
+| Platform & DevOps | 5 | 333,883 | -180 | 0.54% | 0 |
+| Web & backend | 5 | 317,080 | -861 | 0.79% | 1 |
 
 
 ### Watchlist
 
 | Project | Days since push | Open issues / 1k stars | Flag |
 | --- | ---: | ---: | --- |
-| [pallets/flask](https://github.com/pallets/flask) | 61 | 0.05 | stalled |
-| [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 1 | 152.31 | issue load |
-| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 1 | 26.69 | issue load |
-| [open-telemetry/opentelemetry-collector](https://github.com/open-telemetry/opentelemetry-collector) | 1 | 98.42 | issue load |
-| [grafana/grafana](https://github.com/grafana/grafana) | 0 | 39.70 | issue load |
-| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 0 | 161.32 | issue load |
-| [apache/iceberg](https://github.com/apache/iceberg) | 0 | 114.63 | issue load |
-| [apache/arrow](https://github.com/apache/arrow) | 0 | 127.57 | issue load |
+| [pallets/flask](https://github.com/pallets/flask) | 61 | 0.07 | stalled |
+| [dagster-io/dagster](https://github.com/dagster-io/dagster) | 1 | 161.31 | issue load |
+| [dbt-labs/dbt-core](https://github.com/dbt-labs/dbt-core) | 1 | 152.74 | issue load |
+| [duckdb/duckdb](https://github.com/duckdb/duckdb) | 0 | 30.98 | issue load |
+| [kubernetes/kubernetes](https://github.com/kubernetes/kubernetes) | 0 | 26.65 | issue load |
+| [delta-io/delta](https://github.com/delta-io/delta) | 0 | 122.08 | issue load |
+| [apache/iceberg](https://github.com/apache/iceberg) | 0 | 114.72 | issue load |
+| [apache/arrow](https://github.com/apache/arrow) | 0 | 128.78 | issue load |
 
 
 _Generated automatically. Methodology in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md)._
