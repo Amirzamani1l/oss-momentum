@@ -50,8 +50,19 @@ requests/hour, which is not enough for one full run. Use `--limit 3
 - Generated issues carry an HTML-comment marker and only those issues are
   ever reconciled — never add code that modifies human-opened issues.
 
+## Using the data
+
+If you just want to analyse the dataset rather than change the pipeline,
+see [`docs/USING_THE_DATA.md`](docs/USING_THE_DATA.md) for loading
+examples and the column dictionary, and `CITATION.cff` for how to cite
+it.
+
 ## Reporting bugs
 
-Open an issue with what you ran, what you expected, and what happened.
-For data questions, point at the specific rows in
-`data/observations.csv` if you can.
+Open an issue using the bug report template, with what you ran, what you
+expected, and what happened. For data questions, point at the specific
+rows in `data/observations.csv` if you can. To propose a new tracked
+project, use the project suggestion template instead.
+
+Note that issues titled like "X looks stalled" are opened and closed
+automatically by the pipeline; they need no human action.

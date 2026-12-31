@@ -1,0 +1,24 @@
+name: Bug report
+description: A pipeline, metric or report problem (for automated radar findings, see the note below)
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** issues titled like "X looks stalled" / "Unusual momentum: X"
+        are opened automatically by the pipeline and close themselves when
+        the condition clears — no action is needed on those, and this
+        template is for problems a human spotted.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What you ran or read, what you expected, and what happened instead. For data questions, point at the specific rows in `data/observations.csv`.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment (if you ran code)
+      description: OS and Python version (`python --version`).
+      placeholder: "Ubuntu 24.04, Python 3.12"

@@ -44,7 +44,8 @@ Population standard deviation (`ddof=0`), since the tracked set is the
 entire population of interest, not a sample drawn from a larger one.
 
 Guards: fewer than two non-null values yields null; zero variance yields
-zero for every project rather than a division error.
+zero for every project with a value (missing stays missing) rather than a
+division error.
 
 A z above roughly +1.5 means a project is growing markedly faster than
 its peers *this month*. It says nothing about absolute size.

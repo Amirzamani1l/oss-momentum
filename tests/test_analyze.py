@@ -62,6 +62,12 @@ class TestZscore:
         result = analyze.zscore(pd.Series([5.0, 5.0, 5.0], dtype="Float64"))
         assert list(result) == [0.0, 0.0, 0.0]
 
+    def test_zero_variance_keeps_missing_values_missing(self):
+        result = analyze.zscore(pd.Series([5.0, np.nan, 5.0], dtype="Float64"))
+        assert result.iloc[0] == 0.0
+        assert pd.isna(result.iloc[1])
+        assert result.iloc[2] == 0.0
+
     def test_single_value_is_undefined(self):
         result = analyze.zscore(pd.Series([5.0], dtype="Float64"))
         assert pd.isna(result.iloc[0])
