@@ -1,0 +1,38 @@
+name: Suggest a tracked project
+description: Propose adding a project to the radar's tracked set
+labels: [enhancement]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Repository
+      description: In `owner/name` form.
+      placeholder: "owner/name"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which existing category in `src/radar/config.py` fits best?
+      options:
+        - Machine learning
+        - Data engineering
+        - Databases
+        - Visualisation & apps
+        - Platform & DevOps
+        - Web & backend
+        - New category (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why does it belong in the set?
+      description: >
+        The tracked set is deliberately curated — momentum z-scores are
+        computed across the whole set, so additions shift everyone's
+        scores. What would this project add that the current 42 do not
+        already cover?
+    validations:
+      required: true

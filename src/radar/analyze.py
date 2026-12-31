@@ -26,9 +26,10 @@ def _series_for(frame: pd.DataFrame, repo: str) -> pd.DataFrame:
 def delta_over(frame: pd.DataFrame, column: str, days: int) -> pd.Series:
     """Change in `column` over the last `days` days, per repo.
 
-    Uses the earliest observation at or before the cutoff rather than a
+    Uses the newest observation at or before the cutoff rather than a
     fixed row offset, because runs can be skipped (Fridays, outages) and
-    row counts do not map cleanly onto calendar days.
+    row counts do not map cleanly onto calendar days. If no observation
+    is that old yet, the oldest available row is the baseline.
     """
     if frame.empty:
         return pd.Series(dtype="Float64")
@@ -108,7 +109,13 @@ def zscore(series: pd.Series) -> pd.Series:
         return pd.Series([pd.NA] * len(values), index=values.index, dtype="Float64")
     spread = float(valid.std(ddof=0))
     if spread == 0:
-        return pd.Series([0.0] * len(values), index=values.index, dtype="Float64")
+        # Every known value is identical, so each is exactly average;
+        # missing values stay missing rather than becoming a fake 0.
+        return pd.Series(
+            [0.0 if pd.notna(v) else pd.NA for v in values],
+            index=values.index,
+            dtype="Float64",
+        )
     return ((values - float(valid.mean())) / spread).astype("Float64")
 
 

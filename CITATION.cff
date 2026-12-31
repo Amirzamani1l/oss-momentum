@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this dataset or pipeline, please cite it as below."
+title: "Ecosystem Radar (oss-momentum): daily GitHub and PyPI momentum metrics for 42 open-source projects"
+abstract: >-
+  A self-updating dataset tracking momentum across 42 major open-source
+  projects. Three times a day it pulls metrics from the GitHub and PyPI
+  APIs, appends them to a daily time series (data/observations.csv),
+  and publishes relative-growth rankings, momentum z-scores and
+  staleness findings.
+authors:
+  - family-names: "Zamani"
+    given-names: "Amir"
+    alias: "Amirzamani1l"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/Amirzamani1l/oss-momentum"
+keywords:
+  - open-source
+  - github
+  - pypi
+  - time-series
+  - analytics
+  - dataset
