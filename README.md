@@ -1,4 +1,4 @@
-# Ecosystem Radar
+# Ecosystem Radar (oss-momentum)
 
 [![CI](https://github.com/Amirzamani1l/oss-momentum/actions/workflows/ci.yml/badge.svg)](https://github.com/Amirzamani1l/oss-momentum/actions/workflows/ci.yml)
 [![Collect](https://github.com/Amirzamani1l/oss-momentum/actions/workflows/collect.yml/badge.svg)](https://github.com/Amirzamani1l/oss-momentum/actions/workflows/collect.yml)
@@ -12,6 +12,14 @@ The interesting part is not the star counts — it is the **relative growth**.
 A project adding 800 stars a month on a base of 8,000 is moving faster than
 one adding 2,000 on a base of 200,000, and only the second number ever
 makes it into a headline.
+
+## Features
+
+- Daily time series for 42 tracked projects in `data/observations.csv`, rebuilt from archived raw API snapshots under `data/snapshots/`
+- Relative-growth ranking (30-day star growth as a percentage of base) with momentum z-scores, instead of raw star counts
+- Automatic staleness, spike, slump and release-drought findings, reconciled into GitHub issues without touching human-opened issues
+- Hand-generated SVG charts (no plotting dependency) and a self-updating report section in this README
+- Pure, network-free core modules with a pytest suite; only `sources.py` and `storage.py` touch the network or disk
 
 ## What it collects
 
@@ -73,7 +81,7 @@ src/radar/
 scripts/
   collect.py     pipeline entrypoint
   sync_issues.py issue reconciliation entrypoint
-tests/               181 tests, no network
+tests/               pytest suite, no network
 data/observations.csv   the dataset
 ```
 
@@ -86,7 +94,7 @@ disk beyond a handful of dicts.
 ```bash
 pip install -r requirements-dev.txt
 
-pytest                                   # 122 tests
+pytest                                   # test suite, no network
 ruff check . && ruff format --check .    # lint
 
 # Fetch three projects and print the report without writing anything.
@@ -133,6 +141,14 @@ a condition that has not changed produces no action at all.
 **Issue writes are never fatal.** `apply_plan` catches per-issue failures
 and the workflow step is `continue-on-error`. A rejected issue write must
 not fail a run whose data has already merged.
+
+## Limitations
+
+- The tracked set is a fixed, hand-picked list of 42 projects (see `src/radar/config.py`) — it is a radar for those projects, not a survey of all of open source, and the momentum z-scores are only meaningful relative to that set.
+- Star growth is a noisy adoption signal: a conference talk or a front-page post produces spikes unrelated to real usage, and negative growth usually means GitHub pruned spam accounts rather than users leaving.
+- One row per `(date, repo)` is stored even though the pipeline runs three times a day, so the series is daily, not intraday.
+- PyPI metrics only exist for projects that publish to PyPI; projects without a PyPI package have no release-cadence data from that source.
+- A full local run needs a GitHub token in practice — the unauthenticated API limit (60 requests/hour) is not enough for all 42 projects.
 
 <!-- RADAR:START -->
 
@@ -197,6 +213,16 @@ _Generated automatically. Methodology in [`docs/METHODOLOGY.md`](docs/METHODOLOG
 
 <!-- RADAR:END -->
 
+
+## Contributing
+
+Adding a tracked project is one line in `src/radar/config.py`. For that
+and everything else, see [CONTRIBUTING.md](CONTRIBUTING.md). Methodology
+details live in [`docs/METHODOLOGY.md`](docs/METHODOLOGY.md).
+
+If this dataset or the pipeline design is useful to you, a ⭐ on the repo
+helps other people find it.
+
 ## Licence
 
-MIT
+MIT — see [LICENSE](LICENSE).
